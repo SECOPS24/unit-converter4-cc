@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit Converter</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main>
+  <h1>Unit Converter</h1>
+  <nav id="categories" aria-label="Measurement type"></nav>
+  <div class="grid">
+    <div class="side">
+      <label for="from">From</label>
+      <select id="from"></select>
+      <input id="value" type="number" step="any" value="1" inputmode="decimal" aria-label="Value to convert">
+    </div>
+    <button id="swap" type="button" aria-label="Swap units" title="Swap units">&#8646;</button>
+    <div class="side">
+      <label for="to">To</label>
+      <select id="to"></select>
+      <output id="result" for="value from to"></output>
+    </div>
+  </div>
+  <p id="summary" role="status"></p>
+</main>
+<script src="/convert.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
